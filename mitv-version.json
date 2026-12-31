@@ -1,6 +1,6 @@
 {
-  "version": "1.3.6",
-  "url": "https://github.com/Gxxrazn21/mitv-app/releases/download/v1.3.6/MiTV.apk",
-  "notes": "Descargas sin cortes: ya no quedan pedazos perdidos al descargar · Si una descarga vieja tiene un tramo dañado, el video lo salta y sigue",
+  "version": "1.3.7",
+  "url": "https://github.com/Gxxrazn21/mitv-app/releases/download/v1.3.7/MiTV.apk",
+  "notes": "Volver al Inicio es mucho más rápido · La primera pantalla ya no espera a internet · Fichas con el póster completo y botones más cómodos · El video de Fútbol ya se ve en equipos con Android antiguo",
   "mandatory": true
 }
