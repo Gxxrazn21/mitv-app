@@ -1,7 +1,6 @@
 {
-  "version": "1.3.5",
-  "url": "https://github.com/Gxxrazn21/mitv-app/releases/download/v1.3.5/MiTV.apk",
-  "notes": "Buscador de ligas corregido sin vaciar tablas · API de respaldo conjunta (espejo ESPN Web y TheSportsDB) + jornadas recientes · Cancha 2D con formaciones tácticas y caras de jugadores",
-  "mandatory": true,
-  "minVersion": "1.3.5"
+  "version": "1.3.6",
+  "url": "https://github.com/Gxxrazn21/mitv-app/releases/download/v1.3.6/MiTV.apk",
+  "notes": "Descargas sin cortes: ya no quedan pedazos perdidos al descargar · Si una descarga vieja tiene un tramo dañado, el video lo salta y sigue",
+  "mandatory": true
 }
