@@ -1,6 +1,6 @@
 {
-  "version": "1.3.8",
-  "url": "https://github.com/Gxxrazn21/mitv-app/releases/download/v1.3.8/MiTV.apk",
-  "notes": "Transmitir a la TV: ahora busca también los televisores conectados por cable · Puedes agregar un televisor escribiendo su IP · Si no aparece, la app te dice qué revisar",
+  "version": "1.3.9",
+  "url": "https://github.com/Gxxrazn21/mitv-app/releases/download/v1.3.9/MiTV.apk",
+  "notes": "Nuevas fuentes de respaldo para canales y partidos en el reproductor de MiTV. Mejoras en la reproducción de películas, series y anime y en la carga de capítulos de manga. Algunas señales siguen sin estar disponibles.",
   "mandatory": true
 }
